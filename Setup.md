@@ -48,3 +48,7 @@ meteor npm install --save @babel/runtime
 ```
 
 **At the end you can go to the URL of  **[localhost](http://localhost:3000/)**** to see Web interface
+
+
+***
+> Go back to [Home](https://github.com/laser4622/library/wiki)

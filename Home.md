@@ -61,8 +61,7 @@ curl https://install.meteor.com/ | sh
 10. Choose add "+" Symbol.
 11. Choose Meteor
 12. Apply -> Ok
-13. Run the project
-Note you may need to install a package in the terminal
+13. Run the project/// ***Note you may need to install a package in the terminal***
 ```shell
 meteor npm install --save @babel/runtime 
 ```

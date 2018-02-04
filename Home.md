@@ -14,7 +14,7 @@ As database we used **[MongoDB](https://www.mongodb.com/)**
 
 The front is on the stage of development.
 
-## Setup // Installation of meteor
+## Setup 
 
 ### WINDOWS
 

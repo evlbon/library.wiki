@@ -46,7 +46,7 @@ curl https://install.meteor.com/ | sh
 
 + _iOS development requires the latest Xcode._
 
-# For all Operating Systems continue by:
+## For all Operating Systems continue by:
 1. Installing Webstorm from [JetBrains](https://www.jetbrains.com/webstorm/download/).
 2. After installing Webstorm on your device Go to Settings->Version Control->GitHub.
 3. Type in your Login and Password and click "test".

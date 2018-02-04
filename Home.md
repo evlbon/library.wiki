@@ -12,15 +12,15 @@ The backend of the system is developed on **[Meteor](https://www.meteor.com/)** 
 
 As database we used **[MongoDB](https://www.mongodb.com/)**
 
-The front is on the stage of developement.
+The front is on the stage of development.
 
-## Setup
+## Setup // Installation of meteor
 
 ### WINDOWS
 
 **At the beginning you will need to install **[Chocolately](https://chocolatey.org/install)** package manager**
 
-Moreover, Meteor extension are required for this project
+Moreover, Meteor extension is required for this project
 
 **Run this command using an Administrator command prompt:**
 ```shell
@@ -35,25 +35,6 @@ choco install meteor
 
 + _iOS development is not supported.In the command line write_
 
-
-**In addition, you will need to download our project and save it on your drive**
-
-**The next step is download packages to the directory of Inno.lib using cmd**
-
-# ADD HERE
-```shell
-
-```
-
-**After that you need to type on cmd**
-```shell
-C:/.../path>meteor
-```
-
-**At the end you can view our project on **[localhost](http://localhost:3000/)****
-
-
-
 ### OSX / LINUX
 
 **Run the following command in your terminal to install the latest official Meteor release:**
@@ -65,20 +46,32 @@ curl https://install.meteor.com/ | sh
 
 + _iOS development requires the latest Xcode._
 
-**In addition, you will need to download our project and save it on your drive**
-
-**The next step is download packages to the directory of Inno.lib using cmd**
-
-# ADD HERE
+# For all Operating Systems continue by:
+1. Installing Webstorm from [JetBrains](https://www.jetbrains.com/webstorm/download/).
+2. After installing Webstorm on your device Go to Settings->Version Control->GitHub.
+3. Type in your Login and Password and click "test".
+4. On the Welcoming page of Webstorm, click "**Check out from Version Control**".
+5. Select Github.
+6. A window will pop up showing many url(s) showing your recent projects.
+7. Select 
 ```shell
+ https://github.com/laser4622/library.gi 
+```
+8. Now after loading the project into your PC/MAC. Next to Run click Edit Configurations.
+10. Choose add "+" Symbol.
+11. Choose Meteor
+12. Apply -> Ok
+13. Run the project
+Note you may need to install a package in the terminal
+```shell
+meteor npm install --save @babel/runtime 
+```
+13.  go to the terminal in Webstorm and type
+```shell
+   
+   
 
 ```
-
-**After that you need to type on cmd**
-```shell
-C:/.../path>meteor
-```
-
 **At the end you can view our project on **[localhost](http://localhost:3000/)****
 
 

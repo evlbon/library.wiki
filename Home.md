@@ -57,7 +57,7 @@ curl https://install.meteor.com/ | sh
 ```shell
  https://github.com/laser4622/library.gi 
 ```
-8. Now after loading the project into your PC/MAC. Next to Run click Edit Configurations.
+8. Now after loading the project into your PC/MAC. Next to "Run" there is a label for "Edit Configuration" click Edit Configurations.
 10. Choose add "+" Symbol.
 11. Choose Meteor
 12. Apply -> Ok

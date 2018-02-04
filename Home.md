@@ -61,16 +61,13 @@ curl https://install.meteor.com/ | sh
 10. Choose add "+" Symbol.
 11. Choose Meteor
 12. Apply -> Ok
-13. Run the project/// ***Note you may need to install a package in the terminal***
+13. Run the project
+
+13. ***Note you may need to install a package in the terminal***
 ```shell
 meteor npm install --save @babel/runtime 
 ```
-13.  go to the terminal in Webstorm and type
-```shell
-   
-   
 
-```
 **At the end you can view our project on **[localhost](http://localhost:3000/)****
 
 

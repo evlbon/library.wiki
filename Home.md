@@ -2,17 +2,11 @@
 
 > An automated system to manage Innopolis University library. Admin panel for librarians to control and manage the system easily through an interactive interface.
 
- + [Development](#development)
+ + [Development](https://github.com/laser4622/library/wiki/Development)
  + [Setup](#setup)
  + [Features](#features)
  + [Screenshots](meta/README.md)
 
-## Development
-The backend of the system is developed on **[Meteor](https://www.meteor.com/)** using JSX in ECMAScript 6 with the appropriate Astronomy extension.
-
-As database we used **[MongoDB](https://www.mongodb.com/)**
-
-The Web/UI is on the stage of developement.
 
 ## Setup
 

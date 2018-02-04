@@ -8,13 +8,13 @@
  + [Screenshots](meta/README.md)
 
 ## Development
-The backend of the system is developed on **[Meteor](https://www.meteor.com/)** and requires JSX in ECMAScript 6 with the appropriate Astronomy extension.
+The backend of the system is developed on **[Meteor](https://www.meteor.com/)** using JSX in ECMAScript 6 with the appropriate Astronomy extension.
 
 As database we used **[MongoDB](https://www.mongodb.com/)**
 
-The front is on the stage of development.
+The Web/UI is on the stage of developement.
 
-## Setup 
+## Setup
 
 ### WINDOWS
 
@@ -33,7 +33,6 @@ choco install meteor
 
 + _Disabling antivirus (Windows Defender, etc.) will improve performance._
 
-+ _iOS development is not supported.In the command line write_
 
 ### OSX / LINUX
 
@@ -43,8 +42,6 @@ curl https://install.meteor.com/ | sh
 ```
 
 + _For compatibility, Linux binaries are built with CentOS 6.4 i386/amd64._
-
-+ _iOS development requires the latest Xcode._
 
 ## For all Operating Systems continue by:
 1. Installing Webstorm from [JetBrains](https://www.jetbrains.com/webstorm/download/).
@@ -68,13 +65,14 @@ curl https://install.meteor.com/ | sh
 meteor npm install --save @babel/runtime 
 ```
 
-**At the end you can view our project on **[localhost](http://localhost:3000/)****
+**At the end you can go to the URL of  **[localhost](http://localhost:3000/)**** to see Web interface
 
 
 ## Features
 
-## ADD HERE
-# In progress
++ Implementation of Users–Cards and Documents
+
++ Addition and deletion of documents
 
 ## Screenshots
 

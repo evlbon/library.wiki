@@ -1,1 +1,1 @@
-Feel free to contact us via [telegram](t.me/inno_lib)
+Feel free to contact us via [telegram](https://t.me/inno_lib)

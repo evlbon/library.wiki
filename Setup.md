@@ -34,7 +34,7 @@ curl https://install.meteor.com/ | sh
 6. A window will pop up showing many url(s) showing your recent projects.
 7. Select 
 ```shell
- https://github.com/laser4622/library.gi 
+ https://github.com/laser4622/library.git
 ```
 8. Now after loading the project into your PC/MAC. Next to "Run" there is a label for "Edit Configuration" click Edit Configurations.
 10. Choose add "+" Symbol.
